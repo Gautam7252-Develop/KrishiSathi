@@ -1,43 +1,163 @@
-# Dependencies
+# ============================================
+# DEPENDENCIES & PACKAGE MANAGERS
+# ============================================
 node_modules/
+**/node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+npm-shrinkwrap.json
+
+# Python virtual environments
 __pycache__/
+*/__pycache__/
 *.pyc
+*.pyo
+*.pyd
 .Python
 env/
 venv/
 ENV/
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+*.egg-info/
+dist/
+build/
 
-# Environment variables
+# ============================================
+# ENVIRONMENT & CONFIGURATION VARIABLES
+# ============================================
 .env
 .env.local
 .env.*.local
+.env.production
+.env.development
+.env.test
+.env.*.example
+*.pem
+*.key
+*.crt
 
-# IDE
+# ============================================
+# IDE & EDITOR CONFIGURATION
+# ============================================
 .vscode/
 .idea/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-text-project
+*.sublime-text-workspace
+
+# Editor temp files
 *.swp
 *.swo
 *~
-.DS_Store
+*.tmp
+.*.swp
+.vim/
 
-# Build outputs
+# ============================================
+# BUILD & DISTRIBUTION OUTPUT
+# ============================================
 dist/
 build/
-*.egg-info/
+.next/
+out/
+coverage/
+.parcel-cache/
+.cache/
+.turbo/
 
-# Logs
+# ============================================
+# LOGS & DEBUG FILES
+# ============================================
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+lerna-debug.log*
 *.log
+pids/
+*.pid
+*.seed
+.grunt
+.node_repl_history
 
-# OS
-Thumbs.db
+# ============================================
+# TEMPORARY & SYSTEM FILES
+# ============================================
+.tmp/
+temp/
+*.temp
 .DS_Store
+Thumbs.db
+*.bak
+*.backup
+*.swp
+*~
+.eslintcache
+.stylelintcache
 
-# Optional npm cache
+# ============================================
+# IDE SPECIFIC
+# ============================================
 .npm
+.eslintcache
+.stylelintcache
 
-# Package manager lock files (optional - uncomment if you want to lock versions)
-# package-lock.json
-# yarn.lock
+# ============================================
+# OS SPECIFIC
+# ============================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+desktop.ini
+Thumbs.db
+
+# ============================================
+# PACKAGE MANAGERS CACHE
+# ============================================
+.npm/
+.yarn/cache/
+.yarn/install-state.gz
+
+# ============================================
+# DATABASE FILES (local development)
+# ============================================
+*.db
+*.sqlite
+*.sqlite3
+local.db
+
+# ============================================
+# ML/Python specific
+# ============================================
+*.joblib
+*.pkl
+*.pickle
+*.h5
+*.pb
+.ipynb_checkpoints/
+
+# ============================================
+# GENERATED DOCUMENTATION
+# ============================================
+GITHUB_PUSH_GUIDE.md
+GITHUB_PUSH_CHECKLIST.md
+push-to-github.sh
+push-to-github.bat
